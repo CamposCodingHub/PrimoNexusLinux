@@ -1,0 +1,4 @@
+# HYTE THICC Q60 CDC controller (VID 3402, PID 0400).
+# Give the active local desktop user read/write access without granting broad
+# serial-port permissions.  Install with `python3 app.py q60 permissions`.
+SUBSYSTEM=="tty", ATTRS{idVendor}=="3402", ATTRS{idProduct}=="0400", TAG+="uaccess", MODE="0660"
